@@ -1,0 +1,673 @@
+[{
+  "_id": {
+    "$oid": "67b8797c1aec23deeec6d2b9"
+  },
+  "data": {
+    "ruta": "/api/atm",
+    "verbo": "POST",
+    "funcion": "atm",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "obtieneDatosATM"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67b8788a1aec23deeec6d2b8"
+  },
+  "data": {
+    "ruta": "/api/arca",
+    "verbo": "POST",
+    "funcion": "arca",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "obtieneDatosArca"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67bf535db397e7275f54878b"
+  },
+  "data": {
+    "ruta": "/api/enviaMail",
+    "verbo": "POST",
+    "funcion": "enviaMail",
+    "funcionIntermedia": [],
+    "funcionNombre": "enviaMail"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67caf861b397e7275f5487da"
+  },
+  "data": {
+    "ruta": "/api/liquidacion",
+    "verbo": "POST",
+    "funcion": "liquidacion",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "liquidacionesController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67e4397f80c0e04a3400b077"
+  },
+  "data": {
+    "ruta": "/api/yerbaMate/contribuyenteActMail",
+    "verbo": "PUT",
+    "funcion": "trazabilidadym",
+    "funcionIntermedia": [],
+    "funcionNombre": "contribuyenteActMail"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67e70d5c80c0e04a3400b0d1"
+  },
+  "data": {
+    "ruta": "/api/getAuditorias",
+    "verbo": "POST",
+    "funcion": "historialAuditoria",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "getRegistrosParaAuditar"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6823545c80c0e04a3400b336"
+  },
+  "data": {
+    "ruta": "/api/registraNuevasActividades",
+    "verbo": "POST",
+    "funcion": "registroUsuario",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "registraNuevasActividades"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67b879b21aec23deeec6d2bc"
+  },
+  "data": {
+    "ruta": "/api/atm/certificadoProductor",
+    "verbo": "POST",
+    "funcion": "atm",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "generaCertificadoProductorATM"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67b879a21aec23deeec6d2bb"
+  },
+  "data": {
+    "ruta": "/api/atm/email",
+    "verbo": "POST",
+    "funcion": "atm",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "actualizaEmailATM"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67d088f5b397e7275f54885d"
+  },
+  "data": {
+    "ruta": "/api/firmaPDF",
+    "verbo": "POST",
+    "funcion": "firmaPDF",
+    "funcionIntermedia": [],
+    "funcionNombre": "firmaPDF"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67eed71880c0e04a3400b168"
+  },
+  "data": {
+    "ruta": "/api/certificadoProduccionPrimaria",
+    "verbo": "POST",
+    "funcion": "creaCertificados",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "creaCertificadoPP"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67b879961aec23deeec6d2ba"
+  },
+  "data": {
+    "ruta": "/api/atm/alta",
+    "verbo": "POST",
+    "funcion": "atm",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "altaDeIndividuoATM"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67c1fec2b397e7275f5487b7"
+  },
+  "data": {
+    "ruta": "/api/trazabilidad",
+    "verbo": "POST",
+    "funcion": "trazabilidad",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "getTrazabilidad"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67d05665b397e7275f54884c"
+  },
+  "data": {
+    "ruta": "/api/yerbaMate/contribuyente",
+    "verbo": "POST",
+    "funcion": "trazabilidadym",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "contribuyenteTrazabilidadym"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67dbf92680c0e04a3400b023"
+  },
+  "data": {
+    "ruta": "/api/registro",
+    "verbo": "POST",
+    "funcion": "registroUsuario",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "registroUsuario"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67debc6480c0e04a3400b038"
+  },
+  "data": {
+    "ruta": "/api/auditoria",
+    "verbo": "POST",
+    "funcion": "historialAuditoria",
+    "funcionIntermedia": [
+      "validacionToken,validaToken",
+      "validaData,validaDatos",
+      "validaSeguridad,validaSeguridad"
+    ],
+    "funcionNombre": "historialAuditoria"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67f655d680c0e04a3400b1b1"
+  },
+  "data": {
+    "ruta": "/api/certificadoA",
+    "verbo": "POST",
+    "funcion": "creaCertificados",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "creaCertificadoA"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6806528b80c0e04a3400b233"
+  },
+  "data": {
+    "ruta": "/api/estadisticasGenerales",
+    "verbo": "POST",
+    "funcion": "transaccionesAgrupadas",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "getEstadisticasTotalYPrecio"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "68111fa780c0e04a3400b2c8"
+  },
+  "data": {
+    "ruta": "/api/revierteTransaccionYerba",
+    "verbo": "POST",
+    "funcion": "revierteTransaccionYerba",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "revierteTransaccionYerba"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67d04c93b397e7275f548849"
+  },
+  "data": {
+    "ruta": "/api/transacciones/macro",
+    "verbo": "POST",
+    "funcion": "transaccionesAgrupadas",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "macroViewController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67e5a59c80c0e04a3400b0ba"
+  },
+  "data": {
+    "ruta": "/validaCorreoUsuario",
+    "verbo": "GET",
+    "funcion": "validaCorreoUsuario",
+    "funcionIntermedia": [
+      "validacionToken,validaTokenLink"
+    ],
+    "funcionNombre": "validaCorreoUsuario"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67ed2e8f80c0e04a3400b10e"
+  },
+  "data": {
+    "ruta": "/api/enviaEmailValidacion",
+    "verbo": "POST",
+    "funcion": "enviaEmailValidacion",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "enviaEmailValidacion"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67ed5d3380c0e04a3400b11d"
+  },
+  "data": {
+    "ruta": "/api/resetPassword",
+    "verbo": "POST",
+    "funcion": "resetPassword",
+    "funcionIntermedia": [],
+    "funcionNombre": "resetPassword"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67ed666e80c0e04a3400b12a"
+  },
+  "data": {
+    "ruta": "/api/verificaCodigoPassword",
+    "verbo": "POST",
+    "funcion": "resetPassword",
+    "funcionIntermedia": [],
+    "funcionNombre": "verificaCodigoPassword"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67ed68c580c0e04a3400b12f"
+  },
+  "data": {
+    "ruta": "/api/newPassword",
+    "verbo": "POST",
+    "funcion": "resetPassword",
+    "funcionIntermedia": [],
+    "funcionNombre": "newPassword"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "67f7b02080c0e04a3400b1c8"
+  },
+  "data": {
+    "ruta": "/api/respuestaAuditoria",
+    "verbo": "POST",
+    "funcion": "historialAuditoria",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "agregaRespuestaAuditoria"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "68000eb780c0e04a3400b22c"
+  },
+  "data": {
+    "ruta": "/api/cancelaAuditoria",
+    "verbo": "POST",
+    "funcion": "historialAuditoria",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "cancelarAuditoria"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "682c974180c0e04a3400b35b"
+  },
+  "data": {
+    "ruta": "/api/agrupacionDinamica",
+    "verbo": "POST",
+    "funcion": "agrupacionDinamic",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "agrupacionDinamica"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6837577e80c0e04a3400b3a8"
+  },
+  "data": {
+    "ruta": "/api/eliminaUsuario",
+    "verbo": "POST",
+    "funcion": "eliminaUsuario",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "eliminaUsuarioController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "683de53380c0e04a3400b3de"
+  },
+  "data": {
+    "ruta": "/api/generaReporteAuditoria",
+    "verbo": "POST",
+    "funcion": "historialAuditoria",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "generaPdfInformeController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "683a185f80c0e04a3400b3d5"
+  },
+  "data": {
+    "ruta": "/api/reporteAuditoria",
+    "verbo": "POST",
+    "funcion": "historialAuditoria",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "getInformeAuditoria"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6843234a80c0e04a3400b3ed"
+  },
+  "data": {
+    "ruta": "/api/asignaAuditoria",
+    "verbo": "POST",
+    "funcion": "historialAuditoria",
+    "funcionIntermedia": [
+      "validacionToken,validaToken",
+      "validaData,validaDatos",
+      "validaSeguridad,validaSeguridad"
+    ],
+    "funcionNombre": "asignaAuditoriaController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6849d01980c0e04a3400b424"
+  },
+  "data": {
+    "ruta": "/api/getTotalizadores",
+    "verbo": "POST",
+    "funcion": "totalizador",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "totalizadorController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6854617880c0e04a3400b470"
+  },
+  "data": {
+    "ruta": "/api/getLogs",
+    "verbo": "POST",
+    "funcion": "buscaLogs",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "buscaLogController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "685af2d580c0e04a3400b47d"
+  },
+  "data": {
+    "ruta": "/api/revierteLiquidacion",
+    "verbo": "POST",
+    "funcion": "liquidacion",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "revierteLiquidacionesController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6863e48c80c0e04a3400b48e"
+  },
+  "data": {
+    "ruta": "/api/anulaRegistro",
+    "verbo": "POST",
+    "funcion": "anulacionRegistros",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "anulaRegistroController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "68754fe880c0e04a3400b4bf"
+  },
+  "data": {
+    "ruta": "/api/informeNuevoContribuyente",
+    "verbo": "POST",
+    "funcion": "registroUsuario",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "generaReporteNuevosContribuyentesATM"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "689250e49d7ab75eb98b1d58"
+  },
+  "data": {
+    "ruta": "/api/informeCertificadosA",
+    "verbo": "POST",
+    "funcion": "totalizador",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "creaInformeCertAController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "6895e5ae9d7ab75eb98b1d63"
+  },
+  "data": {
+    "ruta": "/api/informeTotalizadores",
+    "verbo": "POST",
+    "funcion": "totalizador",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "creaInformeTotalizadoresController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+},{
+  "_id": {
+    "$oid": "68adb8099d7ab75eb98b1d9e"
+  },
+  "data": {
+    "ruta": "/api/informeRegistroPesaje",
+    "verbo": "POST",
+    "funcion": "totalizador",
+    "funcionIntermedia": [
+      "validacionToken,validaToken"
+    ],
+    "funcionNombre": "creaInformeRegistroPesajesController"
+  },
+  "creadoEl": "20231110171025480",
+  "estado": "A",
+  "idAuth": "651c2851664bf0b65b7babb8",
+  "coleccionAuth": "genesis"
+}]

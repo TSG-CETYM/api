@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio de Sesion CDM</title>
+  <link href="../../publico/cdmisiones.css" rel="stylesheet" >
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body >
+  <div class="l-form-cdMisiones-fondo open" id="l-form-cdMisiones-fondo">
+    
+      <div class="l-form-cdMisiones" id="l-form-cdMisiones">
+        <form  id="form-cdMisiones-login"  class="form-cdMisiones">
+          <a  class="form-cdMisiones__close" style="display: none;"id="input_cdMisiones_key_03"></a>
+          <h4 class="form-cdMisiones__subtitle">Verificacion </h3>
+            <img src="https://auth.cdmisiones.net.ar/publico/logo_white_new.png" id="cdMisiones_logo_misionesD">
+          <div id="cdMisiones_divLogo_cdmisiones">
+              <img src="https://auth.cdmisiones.net.ar/publico/logocdmisiones.png" id="cdmisiones_logo_cdmisiones">
+          </div>  
+          <div id="form-cdMisiones-contenido-error">
+          </div>
+          <div id="form-cdMisiones-contenido-data" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <div><span class="cdmisiones_texto_explicacion" style="margin-bottom: 2rem; font-size: medium; font-weight: 600;"><i style="color:rgb(98, 138, 217)" class="fa-solid fa-circle-check"></i> <%- metodo %> verficado</span></div>
+            <div>
+              <span class="cdmisiones_texto_explicacion" style="margin-bottom: 2rem; font-size: medium;"><%- nombre %> su <%- metodo %> ha sido verificado exitosamente.</span>
+            </div>
+            </div>
+          </div>
+        </form>
+      </div>
+  </div>
+
+
+</body>
+
+
+
+</html>

@@ -1,0 +1,7 @@
+node_modules
+publico
+privado
+key/
+*.pem
+*.p12
+*.key

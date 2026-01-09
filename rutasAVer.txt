@@ -1,0 +1,4 @@
+obtenerTextoDeImagen  API KEY AZURE
+
+replicaAppCliente  tiene cadaenas de mongo
+
